@@ -2,7 +2,7 @@
 # Keep a locally installed CUDA build; setup_gpu.ps1 installs the verified pair.
 torch>=2.11,<2.14
 torchvision>=0.26,<0.29
-transformers==5.17.0
+transformers==5.25.0
 numpy==2.3.2
 Pillow==12.3.0
 opencv-python==5.0.0.93
